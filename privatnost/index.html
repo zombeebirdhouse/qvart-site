@@ -25,14 +25,14 @@ footer{margin-top:40px;color:var(--sub);font-size:14px;line-height:1.9}
 .lead{font-size:20px;color:var(--sub);margin:0 0 22px}
 .badge{display:inline-block;background:var(--or);color:#10142E;font-weight:700;padding:14px 22px;border-radius:14px;border:1.5px solid #10142E;text-decoration:none}
 </style></head>
-<body><div class="wrap"><header><a class="logo" href="/"><img src="/natpis.png" alt="QVART" width="155" height="40"></a><span class="tag">izađi · pokreni se · pobedi ih</span></header>
-<h1>Politika privatnosti</h1><div class="card"><p><strong>Poslednja izmena:</strong> 8. decembar 2026.</p>
+<body><div class="wrap"><header><a class="logo" href="/"><img src="/natpis.png" alt="QVART" width="155" height="40"></a><span class="tag">izađi · pokreni se · pobedi</span></header>
+<h1>Politika privatnosti</h1><div class="card"><p><strong>Poslednja izmena:</strong> 23. decembar 2026.</p>
 <p>QVART je igra za iPhone u kojoj šetnja, trčanje i trening kod kuće postaju udarci Bossu grada. Ova politika
 objašnjava koje podatke prikupljamo, zašto, gde se čuvaju, koliko dugo i koja su tvoja prava.</p>
 <h2>Ukratko</h2>
 <ul>
 <li>Nema reklama. Ne prodajemo podatke i ne pratimo te kroz druge aplikacije.</li>
-<li>Lokaciju <strong>šaljemo na server samo kao trasu ture</strong>. Van ture je koristimo samo na telefonu (kovčeg dana, mapa, podsetnik „kad krenem peške") i ne šaljemo je.</li>
+<li>Lokaciju <strong>šaljemo na server samo kao trasu ture</strong>. Van ture je koristimo samo na telefonu (škrinja dana, mapa, podsetnik „kad krenem peške") i ne šaljemo je.</li>
 <li>Kamera kod treninga radi <strong>samo na tvom telefonu</strong>. Slika se ne snima, ne čuva i ne šalje.</li>
 <li>Iz aplikacije Zdravlje samo <strong>čitamo</strong> treninge koje sam izabereš i nikad ih ne koristimo za reklame.</li>
 <li>Nalog brišeš u aplikaciji, kad god hoćeš.</li>
@@ -73,7 +73,7 @@ Kontakt za sva pitanja o privatnosti: <strong>podrska@qvart.app</strong></p>
 <tr>
 <td><strong>Ture:</strong> vreme početka i kraja, distanca, vreme kretanja, broj koraka</td>
 <td>XP, nivo, niz, misije, udarci na Bossa, provera da nisi bio u vozilu</td>
-<td>ti vidiš detalje; drugi samo <strong>zbirove</strong></td>
+<td>ti vidiš detalje; drugi vide <strong>zbirove</strong>, a komšije iz tvoje opštine i vrstu, dužinu i dan tvoje poslednje aktivnosti (bez sata)</td>
 </tr>
 <tr>
 <td><strong>GPS trasa ture</strong></td>
@@ -83,7 +83,7 @@ Kontakt za sva pitanja o privatnosti: <strong>podrska@qvart.app</strong></p>
 <tr>
 <td><strong>Trening kod kuće:</strong> vežba, broj ponavljanja, vreme</td>
 <td>XP i udarci</td>
-<td>samo ti; drugi vide zbirove</td>
+<td>samo ti; drugi vide zbirove, a komšije iz opštine da je poslednja aktivnost bio trening i kog dana</td>
 </tr>
 <tr>
 <td><strong>Napredak u igri:</strong> nivo, osobine, nivoi treninga, značke</td>
@@ -96,9 +96,14 @@ Kontakt za sva pitanja o privatnosti: <strong>podrska@qvart.app</strong></p>
 <td>kao i ture iznad</td>
 </tr>
 <tr>
-<td><strong>Adresa telefona za obaveštenja</strong> i izabrano pismo</td>
-<td>obaveštenja (npr. rezultat u nedelju u 20h)</td>
+<td><strong>Adresa telefona za obaveštenja</strong>, izabrano pismo i da li želiš jutarnju poruku</td>
+<td>obaveštenja (rezultat u nedelju u 20h, Bravo, jutarnja prognoza i vazduh za tvoju opštinu u 7:30)</td>
 <td>niko</td>
+</tr>
+<tr>
+<td><strong>Bravo:</strong> ko je kome poslao Bravo, za koju aktivnost i kada</td>
+<td>bodrenje komšija iz opštine</td>
+<td>koliko si dobio vidiš samo ti; onaj kome pošalješ Bravo dobija obaveštenje sa tvojim korisničkim imenom</td>
 </tr>
 <tr>
 <td><strong>Prijave igrača i lista blokiranih</strong></td>
@@ -115,7 +120,7 @@ Kontakt za sva pitanja o privatnosti: <strong>podrska@qvart.app</strong></p>
 <p><strong>Lokacija tokom ture</strong> se meri i kad je ekran zaključan (zato aplikacija traži dozvolu „Uvek"; na iPhone-u se
 vidi plavi indikator). Kad završiš turu, praćenje se gasi, a na server ide samo trasa te ture.</p>
 <p><strong>Lokacija van ture</strong> se koristi samo na telefonu i ne šalje se na server:
-- kad otvoriš aplikaciju, za postavljanje <strong>kovčega dana</strong> u tvojoj blizini i centriranje mape;
+- kad otvoriš aplikaciju, za postavljanje <strong>škrinje dana</strong> u tvojoj blizini i centriranje mape;
 - za podsetnik <strong>„kad krenem peške"</strong>, ako ga uključiš: telefon u pozadini primećuje samo kad izađeš iz zone
   (oko 150 m) oko 1–2 mesta gde najčešće počinješ ture, bez praćenja rute. Te zone aplikacija sama izračuna iz
   početaka tvojih tura; ostaju na telefonu. Podsetnik se gasi u Podešavanjima, i sam kad se odjaviš ili obrišeš nalog.</p>
@@ -128,17 +133,25 @@ upisujemo, ne čuvamo u iCloud-u i ne koristimo za reklame, marketing ni prodaju
 iPhone Podešavanja → Zdravlje → Pristup podacima i uređaji → QVART; povlačenje ne utiče na već uvezene ture.</p>
 <p><strong>COROS</strong> (ako povežeš COROS nalog): prijavljuješ se na COROS-ovoj stranici, a mi čuvamo samo pristupni ključ
 na serveru (telefon ga ne vidi). Čitamo samo spisak šetnji i trčanja sa GPS-om i trasu ture koju izabereš da uvezeš;
-ništa ne upisujemo u COROS i ne čitamo druge podatke (san, puls, zdravlje). Vezu prekidaš mejlom na podrska@qvart.app
-ili u COROS podešavanjima. Kad obrišeš QVART nalog, brišemo i pristupni ključ; ako želiš da i COROS ukine pristup,
+ništa ne upisujemo u COROS i ne čitamo druge podatke (san, puls, zdravlje). Vezu prekidaš u aplikaciji
+(Uvezi sa sata → COROS → Prekini vezu), u COROS podešavanjima ili mejlom na podrska@qvart.app. Kad obrišeš QVART nalog, brišemo i pristupni ključ; ako želiš da i COROS ukine pristup,
 uradi to u COROS podešavanjima.</p>
-<p><strong>Prognoza za šetnju</strong> (Open-Meteo) dobija samo koordinate centra tvoje opštine, nikad tvoju lokaciju.</p>
-<p><strong>Šta drugi vide:</strong> korisničko ime, lik, opštinu, nivo, značke i kilometre u Ligi. Ne vide tvoj mejl, trase
-ni lokaciju. Pregledi grada pokazuju samo zaokružene zbirove, sa zakašnjenjem i tek kad u njima ima
+<p><strong>Prognoza za šetnju</strong> (Open-Meteo) dobija samo koordinate centra tvoje opštine, nikad tvoju lokaciju. Kao i
+svaki server, vidi IP adresu telefona koji šalje zahtev (Open-Meteo navodi da logove briše posle najviše 90 dana).</p>
+<p><strong>Kvalitet vazduha</strong> preuzima naš server sa javne stranice beoeko.com (merna mreža Gradskog zavoda za javno
+zdravlje Beograd) i čuva ga po opštinama. Telefon od nas dobija samo stanje za tvoju matičnu opštinu; tvoji
+podaci se nikom ne šalju. QVART nije povezan sa Zavodom.</p>
+<p><strong>Jutarnju poruku</strong> (7:30) šalje naš server: koristi tvoju matičnu opštinu da izabere prognozu i vazduh. Uključena
+je kad dozvoliš obaveštenja, a gasiš je u Podešavanjima → Obaveštenja → Jutarnja prognoza.</p>
+<p><strong>Šta drugi vide:</strong> korisničko ime, lik, opštinu, nivo, značke i kilometre u Ligi. Igrači iz tvoje opštine te
+vide i na listi „Zajedno ove nedelje" (kilometri ove nedelje i poslednja aktivnost: danas, juče ili ranije) i mogu
+da ti pošalju Bravo. Na listi komšija se blokirani igrači međusobno ne vide, a u Ligi ti se igrač koga blokiraš više ne
+prikazuje. Niko ne vidi tvoj mejl, trase ni lokaciju. Pregledi grada pokazuju samo zaokružene zbirove, sa zakašnjenjem i tek kad u njima ima
 dovoljno ljudi.</p>
 <p><strong>Ne prikupljamo:</strong> ime i prezime, broj telefona, kontakte, fotografije iz galerije (izabrana slika lika
 ostaje na telefonu), snimke kamere, lokaciju van ture (na server), reklamni identifikator (IDFA), podatke o plaćanju.</p>
 <p><strong>Automatske provere:</strong> server sam proverava da li je tura stvarna (brzina, vožnja, gustina trase, preklapanje,
-dnevni i nedeljni limit) i može da je ne prizna. To utiče samo na bodove u igri. Ako misliš da je tura pogrešno
+dnevni i nedeljni limit; tura duža od 12 sati se ne priznaje) i može da je ne prizna. To utiče samo na bodove u igri. Ako misliš da je tura pogrešno
 odbijena, piši na podrska@qvart.app i proverićemo je ručno.</p>
 <h2>3. Pravni osnov</h2>
 <p>Izvršenje usluge koju si zatražio (nalog, merenje, igra), tvoj pristanak (lokacija, kamera, obaveštenja —
@@ -151,7 +164,7 @@ interes (fer igra, zaštita zajednice). Primenjuje se Zakon o zaštiti podataka 
 <li><strong>Google (Gmail)</strong> — samo slanje mejla sa kodom za prijavu.</li>
 <li><strong>Expo (650 Industries, SAD) i Apple</strong> — dostava obaveštenja na telefon (adresa telefona, naslov i tekst obaveštenja).</li>
 <li><strong>COROS (Kina / serveri u EU)</strong> — samo ako povežeš COROS nalog: spisak tura i trase koje uvoziš.</li>
-<li><strong>Open-Meteo</strong> — prognoza, bez ikakvih ličnih podataka.</li>
+<li><strong>Open-Meteo (Švajcarska / EU)</strong> — prognoza: koordinate centra opštine i IP adresa telefona (vidi gore).</li>
 <li><strong>Apple</strong> — distribucija aplikacije, mape i Zdravlje, po Apple-ovoj politici.</li>
 </ul>
 <p>Gde pružalac obrađuje podatke u SAD (Expo, Google), prenos se zasniva na EU–SAD okviru za privatnost podataka
@@ -188,5 +201,5 @@ Ako saznamo da je nalog napravila osoba mlađa od toga, nalog brišemo.</p>
 Poverenika u skladu sa zakonom.</p>
 <h2>10. Izmene</h2>
 <p>O važnim izmenama obavestićemo te u aplikaciji pre nego što stupe na snagu. Datum poslednje izmene je na vrhu.</p></div>
-<footer>QVART · Zombee Birdhouse · Beograd · <a href="mailto:podrska@qvart.app">podrska@qvart.app</a><br><a href="/privatnost/">Politika privatnosti</a> · <a href="/uslovi/">Uslovi korišćenja</a> · <a href="/podrska/">Podrška</a> · <a href="https://instagram.com/qvart.app">Instagram</a></footer>
+<footer>QVART · Zombee Birdhouse · Beograd · <a href="mailto:podrska@qvart.app">podrska@qvart.app</a><br><a href="/privatnost/">Politika privatnosti</a> · <a href="/uslovi/">Uslovi korišćenja</a> · <a href="/podrska/">Podrška</a> · <a href="https://instagram.com/qvart.app">Instagram</a><br>Izvori podataka: vazduh — Gradski zavod za javno zdravlje Beograd (<a href="https://www.beoeko.com/">beoeko.com</a>); prognoza — <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0); mapa — © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> saradnici. QVART nije povezan sa njima.</footer>
 </div></body></html>
