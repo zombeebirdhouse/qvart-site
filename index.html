@@ -1,10 +1,10 @@
 <!doctype html><html lang="sr-Latn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>QVART: Beograd protiv Bossa</title>
-<meta name="description" content="QVART je beogradska igra kretanja: svaka šetnja, trčanje i trening kod kuće je udarac na Bossa. Ceo grad udara istog protivnika.">
+<meta name="description" content="QVART: razlog da izađeš i vežbaš, uz igru celog grada. Šetnja, trčanje i trening kod kuće, zajedno sa svojim kvartom.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="QVART: Beograd protiv Bossa">
-<meta property="og:description" content="Svaka šetnja, trčanje i trening kod kuće je udarac. Ceo grad udara istog protivnika.">
+<meta property="og:description" content="QVART: razlog da izađeš i vežbaš, uz igru celog grada.">
 <meta property="og:image" content="https://qvart.app/icon-512.png">
 <meta name="apple-itunes-app" content="app-id=6826202678">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,6 +41,8 @@ a{color:var(--or-t)}
 .boss .when{font-size:14px}
 [data-boss]{display:none}[data-boss].on{display:block}
 .dark{background:var(--ink);color:var(--bg)}
+.kvart{background:var(--card);border-top:2px solid var(--line)}.kvart .w{padding-top:44px;padding-bottom:48px;display:flex;flex-direction:column;gap:12px;max-width:900px}
+.kvart .big{margin:0;font-size:clamp(24px,3.2vw,34px);line-height:1.2}.kvart p{margin:0;font-size:18px;color:var(--sub)}
 .sec{padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:36px}
 h2{margin:0;font-size:clamp(28px,4vw,42px)}
 .cards{display:flex;flex-wrap:wrap;gap:20px}
@@ -83,26 +85,33 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 <main>
 <section class="w hero">
 <div class="txt">
-<div class="eyebrow">Beogradska igra kretanja · iPhone</div>
+<div class="eyebrow">Šetnja · trčanje · trening kod kuće · Beograd</div>
 <h1><img src="/natpis.png" alt="QVART" width="640" height="164"></h1>
-<p class="serif tag">Beograd protiv Bossa.</p>
-<p class="lead">Svaka šetnja, trčanje i trening kod kuće je udarac. Ceo grad udara istog protivnika, a rezultat stiže u nedelju u 20h.</p>
+<p class="serif tag">Nađi razlog da se pokreneš.</p>
+<p class="lead">QVART te motiviše da izađeš u šetnju, istrčiš krug ili vežbaš kod kuće. A da bude zanimljivije, ceo Beograd zajedno igra protiv Bossa.</p>
 <div class="cta"><a class="btn" href="https://apps.apple.com/rs/app/id6826202678" rel="noopener">Preuzmi u App Store-u</a><span class="small">Besplatno · bez reklama · Android uskoro</span></div>
+<p class="small" style="margin:0;font-size:15px">Dovoljno je 5 minuta šetnje. Ne moraš da trčiš ni da voliš igrice.</p>
 </div>
 <div class="boss" data-boss="ekran">
 <img src="/img/ekran.jpg" alt="Boss Ekran, ilustracija" width="720" height="900">
-<div class="in"><div class="lbl">BOSS OVE NEDELJE</div><div class="serif name">Ekran</div>
-<p>Drži grad na kauču, sa ekranom umesto glave. Svaki korak napolju i svaki čučanj u sobi ga slabi.</p>
+<div class="in"><div class="lbl">IGRA · BOSS OVE NEDELJE</div><div class="serif name">Ekran</div>
+<p>Drži grad na kauču, sa ekranom umesto glave. Boss je izgovor koji te drži unutra; svaki tvoj pokret ga slabi.</p>
 <div class="when"><b>Rezultat:</b> nedelja 27.12. u 20h</div></div></div>
 <div class="boss" data-boss="kosava">
 <img src="/img/kosava.jpg" alt="Boss Košava, ilustracija" width="720" height="870">
-<div class="in"><div class="lbl">BOSS OVE NEDELJE · SEZONA 1</div><div class="serif name">Košava</div>
-<p>Duva sa Dunava i tera ljude u kuću. Svaki kilometar koji grad pređe je slabi.</p>
+<div class="in"><div class="lbl">IGRA · BOSS OVE NEDELJE · SEZONA 1</div><div class="serif name">Košava</div>
+<p>Duva sa Dunava i tera ljude u kuću. Boss je izgovor koji te drži unutra; svaki tvoj pokret ga slabi.</p>
 <div class="when"><b>Rezultat:</b> svake nedelje u 20h</div></div></div>
 </section>
 
+<section class="kvart"><div class="w">
+<div class="eyebrow">Zašto se zove QVART</div>
+<p class="serif big">Qvart je kvart: deo grada i ljudi u njemu.</p>
+<p>Sa komšijama iz svog kvarta ideš ka istom cilju: da se svi pokrenemo, da motivišemo jedni druge i da zajedno pobedimo. U svakodnevici, pa na kraju i Bossa.</p>
+</div></section>
+
 <section id="kako" class="dark"><div class="w sec">
-<h2 class="serif">Kako funkcioniše</h2>
+<div style="display:flex;flex-direction:column;gap:8px"><div class="eyebrow" style="color:var(--navy-sub)">Kako funkcioniše</div><h2 class="serif">Beograd protiv Bossa.</h2></div>
 <div class="cards">
 <div class="card"><div class="n">01</div><h3>Šetaj ili trči</h3><p>Uključi turu i kreni. Pređeni kilometri postaju Udar na Bossa. Ne moraš da trčiš, šetnja se računa.</p></div>
 <div class="card"><div class="n">02</div><h3>Vežbaj kod kuće</h3><p>Kad pada kiša ili je vazduh loš, telefon broji čučnjeve, sklekove, iskorake i trbušnjake. Kamera ništa ne snima.</p></div>
